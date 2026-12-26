@@ -46,11 +46,12 @@ nav a[aria-current]{box-shadow:inset 0 -3px var(--rdeca)}
 .dejanja{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
 .gumb.obroba{border:1.5px solid var(--modra);padding:10.5px 20px;color:var(--modra)}.gumb.obroba:hover{background:var(--apnenec)}
 
-.uvod{background:var(--soca);color:#fff;padding-top:clamp(36px,5vw,64px);overflow:hidden}
+/* Naslovnica: nebo je preliv, slika ima prozorno nebo in leži čez spodnji del, besedilo stoji na njej. */
+.uvod{position:relative;overflow:hidden;color:#fff;background:linear-gradient(#075a69,#0b7580 48%,#4fa9ac 78%,#9fd3cf);padding-top:clamp(36px,5vw,64px);padding-bottom:calc(25vw - 6px)}
 .uvod h1{max-width:15ch}
 .uvod p{font-size:20px}
-.gore{display:block;width:100%;height:clamp(270px,37.5vw,620px);object-fit:cover;object-position:58% 100%;margin-top:-110px}
-@media (max-width:1200px){.gore{margin-top:-30px}}
+.gore{--sirina:max(100%,800px);position:absolute;bottom:0;left:min(0px,max(100% - 800px,50% - 417px));display:block;width:var(--sirina);max-width:none;height:auto}
+@media (max-width:1100px){.uvod{padding-bottom:max(39vw,322px)}}
 .uvod .ovoj{position:relative;z-index:1}
 .gumbi{display:flex;flex-wrap:wrap;gap:12px}
 .gumb{display:inline-block;padding:12px 22px;border-radius:4px;font-size:17px;font-weight:700;text-decoration:none}
@@ -142,7 +143,6 @@ footer{background:var(--modra);color:#fff;padding-block:56px 40px}
   .seznam p{grid-column:1/-1}
   .pravila li{grid-template-columns:112px minmax(0,1fr);gap:14px}
   .pravila b{font-size:23px}
-  .gore{margin-top:-20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:480px){.zgodovina{grid-template-columns:minmax(0,1fr)}.zgodovina dt{padding-bottom:0}.zgodovina dd{border:0;padding-top:4px}}
