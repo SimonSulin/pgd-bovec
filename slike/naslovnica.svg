@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 540" width="1440" height="540">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 540" preserveAspectRatio="xMidYMax slice" width="1440" height="540">
 <path fill="#0b7a82" d="M0 0H1440V540H0Z"/>
 <path fill="#1b8990" d="M0 250C240 215 480 262 760 236S1210 205 1440 240V540H0Z"/>
 <path fill="#dcebec" d="M540 360 612 276 634 258 656 270 690 236 712 252 730 246 772 292 840 360Z"/>
