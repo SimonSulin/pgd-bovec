@@ -49,7 +49,8 @@ nav a[aria-current]{box-shadow:inset 0 -3px var(--rdeca)}
 .uvod{background:var(--soca);color:#fff;padding-top:clamp(36px,5vw,64px);overflow:hidden}
 .uvod h1{max-width:15ch}
 .uvod p{font-size:20px}
-.gore{display:block;width:100%;height:clamp(230px,34vw,460px);margin-top:-40px}
+.gore{display:block;width:100%;height:clamp(270px,37.5vw,620px);object-fit:cover;object-position:58% 100%;margin-top:-110px}
+@media (max-width:1200px){.gore{margin-top:-30px}}
 .uvod .ovoj{position:relative;z-index:1}
 .gumbi{display:flex;flex-wrap:wrap;gap:12px}
 .gumb{display:inline-block;padding:12px 22px;border-radius:4px;font-size:17px;font-weight:700;text-decoration:none}
@@ -141,7 +142,7 @@ footer{background:var(--modra);color:#fff;padding-block:56px 40px}
   .seznam p{grid-column:1/-1}
   .pravila li{grid-template-columns:112px minmax(0,1fr);gap:14px}
   .pravila b{font-size:23px}
-  .gore{margin-top:0}
+  .gore{margin-top:-20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media(max-width:480px){.zgodovina{grid-template-columns:minmax(0,1fr)}.zgodovina dt{padding-bottom:0}.zgodovina dd{border:0;padding-top:4px}}
